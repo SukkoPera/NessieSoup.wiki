@@ -1,17 +1,8 @@
-Contents:
-
-1. About the Author
-2. Introduction
-3. SNES Multi-out cable connector pins.
-4. SNES Controller cable connector pins.
-5. SNES Controller Communication Protocol
-6. SNES Controller Button-to-Clock Pulse Assignment
-
-[Document Version: 1.01] [Last Updated: 3/26/96]
-
 ## About the Author
 Author: Jim Christy
+
 Version: 1.01
+
 E-Mail: jchristy@hplred.HP.COM
 
 ## Introduction
@@ -68,7 +59,7 @@ to be reduced to 0.7v by using a lower load impedance than 75 ohms. The Y/C
 (S-VHS) signals *appear* to be directly usable, but tests cannot be made
 until I find the pinouts for the S-VHS connector on my TV.
 
-## SNES Controller cable connector pins.
+## SNES Controller Cable Connector Pins
 I could not find a Nintendo numbering scheme, so I made one up. The view is
 looking back "into" the connector on the CABLE.
 
@@ -90,7 +81,7 @@ looking back "into" the connector on the CABLE.
         6       ?                       no wire
         7       Ground                  Brown
 
-### Additional notes
+### Additional Notes
 Pins 5 and 6 show a DC voltage of 5v on a DMM. I forgot to look at them on a scope so there may pulses too. However, they don't connect to anything at present.
 
 The controllers have a small circuit board with 2 surface mount 14-pin ICs, marked by Nintendo as IC-A and IC-B. Although rubber domes are used to provide the tactile response of the buttons, they are not capacitive technology as originally thought. Instead they use what appears to be carbon impregnated rubber on the underside which makes a resistive path (200 ohms) across 2 carbon coated PCB pads when depressed.
@@ -153,5 +144,7 @@ At the end of the 16 cycle sequence, the serial data line is driven low until th
         15              none (always high)
         16              none (always high)
 
-### Additional notes
+### Additional Notes
 Clock cycles 13-16 are essentially unused. It would be interesting to see how the SNES responds if we drive low button data during these cycles. Nintendo may use these for future controllers with more capabilities.
+***
+[Document Version: 1.01] [Last Updated: 3/26/96]
