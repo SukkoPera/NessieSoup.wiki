@@ -17,7 +17,7 @@ Results will be stored in a 16-bit word per controller (`ctrl1` and `ctrl2`).
 The lowest 12 bits represent a button each, see the constants below for more information.
 The high nibble of the high byte can be used for controller detection as such:
 ```asm
-	lda ctrl1 + 1
+	lda ctrl1 + 1                            ; Or ctrl2 + 1, of course
 	and #SNES_DETECT_MASK
 	cmp #SNES_DETECT_MASK
 	bcc .not_detected
