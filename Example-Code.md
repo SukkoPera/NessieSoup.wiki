@@ -1,6 +1,6 @@
 This page contains some ASM code that shows how the SNES controllers can be read.
 
-All code is in [ACME Assembler](https://sourceforge.net/projects/acme-crossass/) syntax but it be trivially adapted to any assembler.
+All code is in [ACME Assembler](https://sourceforge.net/projects/acme-crossass/) syntax but it can be trivially adapted to any assembler.
 
 ## How To Use
 During initialization of your program add:
