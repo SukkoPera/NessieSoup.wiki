@@ -38,8 +38,8 @@ The high nibble of the high byte can be used for controller detection as such:
 
 BIT_CLOCK = 1 << 7
 BIT_LATCH = 1 << 6
-;BIT_P1_DATA0 = 1 << 1
-;BIT_P2_DATA0 = 1 << 0
+BIT_P1_DATA0 = 1 << 1
+BIT_P2_DATA0 = 1 << 0
 
 BITS_INPUT = BIT_P1_DATA0 | BIT_P2_DATA0    ; Userport bits that must always be kept HIGH (so that they act as INPUTs)
 
