@@ -43,13 +43,13 @@ BITS_INPUT = BIT_P1_DATA0 | BIT_P2_DATA0    ; Userport bits that must always be 
 
 USERPORT = $fd10
 
-; These are scratch bytes for the controlle read routines, they are kept in zero-page for speed but this is not strictly
+; These are scratch bytes for the controller read routines, they are kept in zero-page for speed but this is not strictly
 ; necessary.
 ZP_SCRATCH1 = $d0
 ZP_SCRATCH2 = $d1
 
 ; These values can be used to test the FIRST (low) byte of controller data, even though my recommendation would be to
-; check the individual bits by lsr'ing them into the carry but one by one. 1 means pressed.
+; check the individual bits by lsr'ing them into the carry but one by one. Clear (0) means pressed.
 DIR_RIGHT       = (1 << 0)
 DIR_LEFT        = (1 << 1)
 DIR_DOWN        = (1 << 2)
@@ -67,7 +67,7 @@ BTN_A           = (1 << 3)
 
 SNES_DETECT_MASK = $0f
 
-; Controller status will be stored in this 16 bit word, one bit per button, according to the masks above
+; Controller status will be stored in these 16-bit words, one bit per button, according to the masks above
 ctrl1      !word $0000
 ctrl2      !word $0000
 
