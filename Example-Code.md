@@ -51,7 +51,7 @@ ZP_SCRATCH1 = $d0
 ZP_SCRATCH2 = $d1
 
 ; These values can be used to test the FIRST (low) byte of controller data, even though my recommendation would be to
-; check the individual bits by lsr'ing them into the carry but one by one. Clear (0) means pressed.
+; check the individual bits by lsr'ing them into the carry but one by one. Set (1) means pressed.
 DIR_RIGHT       = (1 << 0)
 DIR_LEFT        = (1 << 1)
 DIR_DOWN        = (1 << 2)
@@ -92,7 +92,7 @@ nssoup_read:
 	lda #(BIT_LATCH | BIT_CLOCK | BITS_INPUT)  ; Latch+clock high...
 	sta USERPORT
 	lda #(BIT_CLOCK | BITS_INPUT)       ; ... then latch back low (6502 is so slow that 4021 minimum times should always
-	sta USERPORT                        ; be respeced, as they are hundreds of nanoseconds)
+	sta USERPORT                        ; be respected, as they are hundreds of nanoseconds)
 
 	; Now shift in 2 bytes!
 .first_byte:
