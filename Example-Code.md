@@ -1,4 +1,4 @@
-This page contains some ASM code that shows how the 2 SNES controllers can be read.
+This page contains some ASM code that shows how the SNES controllers can be read.
 
 ## How To Use
 During initialization of your program add:
