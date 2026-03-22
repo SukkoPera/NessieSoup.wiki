@@ -38,8 +38,8 @@ The high nibble of the high byte can be used for controller detection as such:
 
 BIT_CLOCK = 1 << 7
 BIT_LATCH = 1 << 6
-BIT_P1_DATA0 = 1 << 1
-BIT_P2_DATA0 = 1 << 0
+;BIT_P1_DATA0 = 1 << 1
+;BIT_P2_DATA0 = 1 << 0
 
 BITS_INPUT = BIT_P1_DATA0 | BIT_P2_DATA0    ; Userport bits that must always be kept HIGH (so that they act as INPUTs)
 
@@ -137,12 +137,11 @@ shift_in:
 	ldx #8
 
 .readbit:
-	; Well, this will need to be adapted if the data bit changes, but it is probably faster
 	lda USERPORT
 	eor #$ff					; The hardware works active-low but we want 1 to mean "pressed"
-	lsr a
+	lsr
 	rol ZP_SCRATCH2
-	lsr a
+	lsr
 	rol ZP_SCRATCH1
 
 	; Move on to next bit by pulsing clock
