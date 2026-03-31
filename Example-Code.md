@@ -62,10 +62,10 @@ BTN_Y           = (1 << 6)
 BTN_B           = (1 << 7)
 
 ; These values can be used to test the SECOND (high) byte of controller data
-BTN_R           = (1 << 0)
-BTN_L           = (1 << 1)
-BTN_X           = (1 << 2)
-BTN_A           = (1 << 3)
+BTN_R           = (1 << 4)
+BTN_L           = (1 << 5)
+BTN_X           = (1 << 6)
+BTN_A           = (1 << 7)
 
 SNES_DETECT_MASK = $0f
 
